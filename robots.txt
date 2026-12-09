@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://santafeleakfinders.github.io/santafe-leak-finders/sitemap.xml
